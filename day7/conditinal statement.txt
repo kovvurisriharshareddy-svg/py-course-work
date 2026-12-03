@@ -1,0 +1,34 @@
+CONDITIONAL STATEMENT 
+
+IN python conditional statements are used to make decisions
+--conditional statement changes the program execution flow
+
+Types of conditional statements
+- if
+- if else
+- if - elif - else
+- nested if
+
+
+1.if
+
+## syntax
+ if condition:
+     block code
+code in the (if block) gets executed only if the condition is true
+
+2. if else
+
+## syntax
+
+if condition:
+	block code
+else:
+	blockcode
+
+the code in the else block gets executed whenever  the condition in the if block is false
+
+
+to open jupyter note book  python -m notebook
+
+ 
