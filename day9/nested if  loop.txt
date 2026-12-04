@@ -1,0 +1,11 @@
+nested if  loop
+syntax = 
+if condition1:
+	if condition2:
+	     code block
+ 	else :
+             code block
+else:
+	code block
+
+a conditional statement with in a conditional statement

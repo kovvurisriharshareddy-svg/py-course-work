@@ -1,0 +1,34 @@
+IF -ELIF ELSE
+
+	### syntax
+if condition1:
+	##block code
+elif condition2:
+	## block code
+else:
+	# block code
+
+in elif ladder the program execution checks condition until any condition become true and excecutes the respective block after that program execution goes to out of block
+
+## in elif statements once the condtion is true. program excecutes its respective code and exit's the code
+
+if all coditions are false it exectes else code
+
+
+
+##
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
