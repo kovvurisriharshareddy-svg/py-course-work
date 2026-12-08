@@ -1,0 +1,53 @@
+indexing
+s = 'fsgerg'
+indexing starts from 0
+f - first element is the zeroth index
+s[0] = f
+index ranges from 0 to n-1 where n is length of data(can be string list , tuple, dict)
+
+
+string slicing
+extracting substring from the string using syntax
+syntax:
+s = "dasfsgdfdag"
+slicing
+s[start:end:step]
+start and end values are index values
+s[0:2] = "da" (end value is not included) in any slicing
+          resulting output is at index of 0 and1
+
+s[0:5:2] = "dss" step indicates stepping over the values
+             1- indicates skiping one index after start 0+1,1+1,2+1                (indexes
+             2 -indicates skipping 2 index valuesafter start index
+                0, 0+2,2+2 (indices)
+     index 0 = d index 1 (skip) index 2 s index3 (skip)
+     index 4 s index 5 -   end(not included
+
+### STRING OPERATIONS
+
+# 1. STRING CONCATINATION
+     joins multiple strings as a single string usind + operator
+ s1 = "code"
+s2 = "gnan"
+s3 = s1+s2    
+
+# 2. STRING REPITATION
+    Repeats same string specified number of times
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
