@@ -1,0 +1,21 @@
+set
+{}
+duplicates not allowed 
+elements cannot be changed 
+order cannot be changed
+
+update(new_Set). it adds new_Set elements to set
+
+element removing methods
+remove(ele) it removes specified elements from set if it exists. otherwise, KEYERROR
+discard(ele) it removes the specified element from the set if it exists.  otherwise, returns nothing
+pop()        it removes random elements from the set
+
+Set Operations
+union: set1.union(set2)  set3 which retains all the element in both set1 and set2 while rmoving all the duplicates
+intersection : set1.intersection(set2)  retains all the common elements in from set1 and set2 
+
+difference :  set1.differnce(Set2) returns all the elemts in set1 but not  in other sets
+
+symmetric_differnce: retuns all the non common elements
+ 
