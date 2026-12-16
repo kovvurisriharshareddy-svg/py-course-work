@@ -1,0 +1,53 @@
+loops repetedly perform same task again and again until it meets the condition
+
+--- with out loops
+- code length will increase
+- need to write same logic again and again
+
+--- with loop
+- reduces code length
+- implements logic single time in a loop
+
+types of loops
+- for loop
+-while loop
+
+for loop
+syntax 
+ for iterator in iterable:
+     block code
+ else:------------- (else is optional)
+    ele block code
+-- for loop is best to iterate overall list set tuple string or dicionary
+-- we will select for loop when u know the total number of itrations
+-- for loops are either increment or decrement with same step size
+
+range function
+
+syntax range(start , end, step)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+while loop
+
+
+

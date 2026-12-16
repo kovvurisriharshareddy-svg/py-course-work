@@ -1,0 +1,9 @@
+setdefault
+dictionary.setdefault(key, default_value)
+
+student = {"name": "Ravi", "age": 25}
+
+x = student.setdefault("name", "Rahul")
+
+print(x)
+print(student)

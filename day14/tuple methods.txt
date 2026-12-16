@@ -1,0 +1,13 @@
+TUPLES AND TUPLE METHODS
+
+TUPLE is a ordered collection of different data elements
+- immutable
+- denoted by()
+
+characteristics
+- ordered collection
+- immutable
+-access through indexing
+- slicing
+- heterogenous datatype
+- allows duplicates

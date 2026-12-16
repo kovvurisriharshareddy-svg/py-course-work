@@ -1,0 +1,25 @@
+list methods
+
+append() 
+
+to add a single element or a set of elements to the list
+note- two sparate elements cannot be added to list
+ex list.append(10, 20) --tyhpe error
+either it should  be lis.append(10)
+or list.append([10,20]
+
+insert
+
+method inserts the single element or single sequence of elements can be inserted at a particular index value
+
+extend
+unlike append it adds elements in the sequence as individual elements 
+to list that is being extended
+
+
+remove
+removes first element in the list
+
+pop
+pops out the first element from the list
+

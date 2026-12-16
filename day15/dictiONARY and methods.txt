@@ -1,0 +1,39 @@
+dictionary allows immutable data types as keys
+dictionary values allows duplicates
+it doesn't support indexing and slicing
+
+it has two objects
+key: value ( these are linked together) 
+key object is immutable
+
+value is mutable
+(
+Data type	Can be a key?	Can be a value?
+String	   Yes	                  Yes
+Integer	  Yes	                   Yes
+Tuple	Yes, if all elements are hashable	Yes
+Set	No	                   Yes
+List	No	                  Yes
+Dictionary	No	          Yes
+
+
+Yes! This is called a Nested Dictionary (a dictionary inside another dictionary).
+
+You can store an entire dictionary as the value of another dictionary.
+
+##### code analysiss
+
+student = {
+    "student1": {
+        "name": "Ravi",
+        "age": 25,
+        "marks": 90
+    },
+    "student2": {
+        "name": "Rahul",
+        "age": 24,
+        "marks": 85
+    }
+}
+
+print(student)
