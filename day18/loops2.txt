@@ -1,0 +1,13 @@
+while loop
+syntax
+
+ while condition:
+ 	## code block
+        ###increment or decrement
+ else:
+     # else block
+
+while is a infinite loop - if there is not incre/decre on intial condition
+iterations will go on continuously until the stop condition is met
+
+
