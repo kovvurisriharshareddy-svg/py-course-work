@@ -1,0 +1,23 @@
+FUNCTION
+ is a resuable block of code used to perform specific code
+
+syntax
+## function definition block
+  def function_name(parameter_list)
+       # block code
+        return exp/val
+## function calling block
+ 
+the function block executes only when the function is called upon
+
+ADVANTAGES
+1. optimizes the length of code
+2. do not have to code with same logic multiple times
+3.easy to debug
+
+parameters
+the variables are definef inside the function block which is defined inside parenthesis
+arguments
+The variables are dfined inside function calling block. those are inputs to the function calling block
+
+the variables act as inputs to the function definition block
