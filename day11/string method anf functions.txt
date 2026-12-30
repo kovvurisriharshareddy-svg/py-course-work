@@ -1,0 +1,86 @@
+string methods:
+
+ s = "raviteja"
+ 
+syntax 
+  object. method()
+
+s.upper() == results in RAVITEJA
+
+## case conversion methods
+ 1.  upper() - CONVERTS EVERY CHARCTER INTO UPPER CASE
+ 2.  lower() -  Converts every charcter to lower case
+
+ 3. swapcase() -  converts upper to lowercase and viceversa
+
+ 4. capitalize() - converts first in the sentence to upper and the rest into lower case charcters
+ 5. tittle()  - converts first char of every word to upper and the rset into lower case
+
+
+###  white space removing methods
+strip()
+lstrip()
+rstrip()
+# white space removal methods
+1. strip() - removes blank spaces left and right sides of a string
+2. lstrip() - removes blank space on left side of a string
+3. rstrip() - removes blank space on right side of
+
+#### substring index finding
+index(sub_str): it returns first occurance sub string index position if it exists, otherwise the result is value erroe
+find(sub_str): it returns first occurance sub string index position if exixts otherwise returns -1
+
+index(sub_str, start:end)
+find(sub_str, start:end)
+
+## find substring count
+count(substring) -  returns total occurances of sub string
+## replace operation
+replace(oldstr, newstr) it replaces old string with a new string
+
+
+## split function
+split(sub_str) - it splits string into list of sub strings, default it splits at space
+
+##  "sep".join(list_of_wors) =it joins all the words with a separator
+
+
+### string checking methods(
+
+- is.upper() ----------- returns true if entire string is upper
+- is.lower() ----------- returns true if entire string is lower
+- is.title() ------------returns true if entire string in title format
+- is.alpha() ------------returns true if entire string consist of alphabets
+- is.digit() ------------returns true if entire sting consists of digits
+- is.alnum()-------------returns true if string consists of both alpabtes and digits
+- startswith(sub_str)----returns true if string starts with that particular substring
+- endswith(sub_str)------returns true if string ends with that particular substring
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
