@@ -1,0 +1,14 @@
+it is a special function that does not have any name
+ it is also called lambda function
+it Is a single line function
+
+syntax
+lambda args:expression
+
+## single line if -else
+# syntax true exp if conditon else false condi
+
+map(function, iterable)
+
+filter(function, iterable)
+filters all the zero values and returns only non zero values
